@@ -1,3 +1,4 @@
+
 const originalString = "I love cats.";
 console.log("Original string:");
 console.log(originalString);
@@ -18,9 +19,8 @@ const learningSentence = "I love learning!";
 console.log("Original learning sentence:");
 console.log(learningSentence);
 
-const repeatedLove = "love ".repeat(3)
+const repeatedLove = "love ".repeat(3).trimEnd();
 console.log(repeatedLove);
 
 const newSentence = `I ${repeatedLove} learning.`;
 console.log(newSentence);
-
